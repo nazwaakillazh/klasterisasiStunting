@@ -1,0 +1,10 @@
+streamlit
+pandas
+numpy
+plotly
+geopandas
+shapely
+folium
+streamlit-folium
+matplotlib
+scikit-learn
